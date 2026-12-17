@@ -1,0 +1,67 @@
+<h1>Vetores.</h1>
+
+<h2>O que são vetores?</h2>
+
+
+<p>Já sabemos que variáveis guardam elementos de diversos tipos, como int, 
+    float e char. Podemos imaginar cada variável como uma caixinha que guarda
+    um valor, e para cada novo valor criamos uma nova caixa.</p>
+<p>Agora imagine que precisamos guardar a idade de todas as pessoas de uma sala de aula.
+    Se a sala tivesse 30 pessoas, precisaríamos criar 30 variáveis. Se alguém entrasse
+    na turma, precisaríamos criar mais uma variável e se saísse alguém, 
+    precisaríamos apagar uma variável. Isso seria muito trabalhoso e pouco prático, já que
+    para guardar as idades de outras turmas, teríamos que criar novos programas.
+</p>
+<p>Assim, se uma variável é uma caixinha que guarda um valor, um vetor é uma prateleira
+    que guarda várias caixas do mesmo tipo, organizadas em sequência. 
+    Cada caixa da prateleira é chamada de elemento do vetor e cada elemento tem um índice.
+</p>
+<p>O índice de um elemento é a posição que ele ocupa na prateleira. 
+    Por exemplo, o primeiro elemento tem índice 0, o segundo tem índice 1, e assim por diante. 
+    Vamos supor que queremos guardar, então, as idades de 5 pessoas. Podemos criar um vetor chamado idades:
+</p>
+
+<p><code>int idades[5];</code></p> 
+
+<table class="array">
+  <tr class="valores">
+    <td>19</td>
+    <td>22</td>
+    <td>20</td>
+    <td>18</td>
+    <td>22</td>
+  </tr>
+  <tr class="indices" style="color:red">
+    <td>0</td>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
+    <td>4</td>
+  </tr>
+</table>
+
+
+
+
+<style>
+     .array {
+    border-collapse: collapse;
+  }
+
+  .array td {
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .valores td {
+    border: 1px solid black;
+  }
+
+  .indices td {
+    color: red;
+    font-size: 12px;
+  }
+</style>
+

@@ -4,38 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Maratona Unioeste</title>
-    
+    <link rel="stylesheet" href="../estilo/inicial.css">
+    <link rel="icon" href="../assets/logo_roxo.svg" type="image/svg+xml">
 </head>
 <body>
 <!--logo, titulo, icones do menu-->
     <header>
-        <h1>Maratona de Programação</h1>
-        <nav>
-            ul>
-                <li><a href="inicial.html">Início</a></li>
-                <li><a href="conteudos.html">Conteúdos</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
+        <h1 >Maratona de Programação</h1>
+        <h2>Unioeste</h2>
+        <img class="logo" src="../assets/logo_roxo.svg" alt="logo maratona" title="Logo MU">
+
+        <nav class="icones">
+            <a href="https://www.instagram.com/maratona_unioeste/" target="_blank">
+                <img class="icon" src="../assets/instagram.svg" alt="instagram" title="Instagram">
+            </a>
+            <a href="https://www.youtube.com/@maratonaUNIOESTE" target="_blank">
+                <img class="icon" src="../assets/youtube.svg" alt="youtube" title="Youtube">
+            </a>
+            <a href="https://maratona.sbc.org.br/calendario.html" target="_blank">
+                <img class="icon" src="../assets/calendario.svg" alt="calendario" target="_blank" title="Calendário">
+            </a>
+            
     </nav>
     </header>
 
     <!--conteudo principal, com artigo sobre e lista de conteudos-->
     <main>
-        <article>
-            <h2>Conheça o projeto</h2>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
-                Eaque, nulla corrupti quas, tempore ducimus quos quibusdam suscipit et dolore
-                nostrum esse unde eligendi similique inventore quisquam velit nihil quae vero.
+        <article class="sobre">
+            <h1>Maratona de Programação</h1>
+            <h2>Sobre o projeto</h2>
+            <p>A Maratona Unioeste (MU) é um projeto de extensão que incentiva a participação de estudantes
+                em competições de programação, como a Olimpíada Brasileira de Informática (OBI) e a International Collegiate Programming Contest (ICPC).
+                O projeto é voltado para estudantes de graduação da Unioeste, mas também está aberto a estudantes de outras instituições!
             </p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-            Tempore sequi autem nobis veniam. Exercitationem corporis fuga ab dignissimos, cum voluptatibus vero 
-            explicabo nam error provident, quaerat, voluptatum deserunt? Excepturi, cum.</p>
-        </article>
+            <h2>O que você vai encontrar</h2>
+            <p>Esse blog tem como objetivo compartilhar conhecimentos e experiências em relação à maratona competitiva.
+                Assim, você vai encontrar os principais conteúdos de prova, sugestões de questões e dicas de como estudar e praticar.
+                É importante lembrar que a participação em maratonas de programação oferece vários benefícios, como o desenvolvimento de habilidades de resolução de problemas, trabalho em equipe e raciocínio lógico.</p>
+            </article>
 
-        <button><a href="conteudos.html">Começar</a></button>
+            <a href="conteudos.html" class="button">Começar</a>
 
+        
+            <aside id="maratona-sim" aria-label="Simulador de algoritmos">
+                <h2>Simulador de algoritmos</h2>
+
+                <div class="sim-abas" role="tablist" aria-label="Temas do simulador">
+                    <button type="button" data-aba="prefixo" role="tab" aria-selected="true">Prefixo</button>
+                    <button type="button" data-aba="dfs" role="tab" aria-selected="false">DFS</button>
+                    <button type="button" data-aba="vector" role="tab" aria-selected="false">Vector</button>
+                </div>
+
+                <div id="sim-conteudo"></div>
+                <div class="sim-msg" id="sim-mensagem" aria-live="polite"></div>
+</aside>
     </main>
+
     <footer>
-        <p>Autor, data</p>
+        <p>Daniele Carvalho © 2026</p>
     </footer>
+
+    <script src="../js/simulador.js"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,21 +7,21 @@
     <link rel="stylesheet" href="../estilo/admin.css">
 </head>
 <body>
-        <form action="login">
-            <h1>Login</h1>
-            <label for="email">Email</label>
-            <input type="email" name="email" id="email" required>
-            <br>
+    <form action="/login" method="post">
+        <a href="inicial.html" class="voltar">
+            <img src="../assets/back.svg" alt="Voltar">
+        </a>
 
-            <label for="senha">Senha</label>
-            <input type="password" name="senha" id="senha" required>
-            <br>
-            <button type="submit">-></button>
-            <div #nota>Somente para administradores</div>
+        <h1>Login</h1>
+        <img src="../assets/logo_roxo.svg" alt="Logo Maratona">
 
-            <img src="../assets/logo_roxo.svg" alt="logo maratona">
-        </form action="\login" method="post">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" required>
 
+        <label for="senha">Senha</label>
+        <input type="password" name="senha" id="senha" required>
 
+        <button type="submit">Entrar</button>
+    </form>
 </body>
 </html>

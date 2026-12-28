@@ -1,0 +1,92 @@
+
+<h2>Estruturas Condicionais</h2>
+
+<p>
+    As estruturas condicionais permitem que um programa tome decisões de acordo com determinadas condições. Elas são utilizadas quando precisamos executar diferentes instruções dependendo dos valores recebidos ou das situações encontradas durante a execução.
+</p>
+
+<h3>Estrutura if</h3>
+
+<p>
+    O comando <code>if</code> executa um bloco de código somente quando determinada condição é verdadeira.
+</p>
+
+<pre><code>int idade = 20;
+
+if (idade >= 18) {
+    cout &lt;&lt; "Maior de idade";
+}</code></pre>
+
+<p>
+    Nesse exemplo, como a idade é maior ou igual a 18, a condição é verdadeira e a mensagem será exibida.
+</p>
+
+<h3>Estrutura if e else</h3>
+
+<p>
+    Quando precisamos definir um comportamento alternativo, utilizamos o comando <code>else</code>. Ele será executado quando a condição do <code>if</code> for falsa.
+</p>
+
+<pre><code>int numero;
+cin &gt;&gt; numero;
+
+if (numero % 2 == 0) {
+    cout &lt;&lt; "Numero par";
+} else {
+    cout &lt;&lt; "Numero impar";
+}</code></pre>
+
+<h3>Estrutura else if</h3>
+
+<p>
+    Quando existem várias possibilidades, podemos utilizar <code>else if</code> para verificar diferentes condições em sequência.
+</p>
+
+<pre><code>int nota;
+cin &gt;&gt; nota;
+
+if (nota >= 90) {
+    cout &lt;&lt; "Excelente";
+} else if (nota >= 70) {
+    cout &lt;&lt; "Aprovado";
+} else if (nota >= 50) {
+    cout &lt;&lt; "Recuperacao";
+} else {
+    cout &lt;&lt; "Reprovado";
+}</code></pre>
+
+<h3>Switch case</h3>
+
+<p>
+    Outra estrutura condicional é o <code>switch</code>, utilizada principalmente quando precisamos comparar uma variável com diferentes valores constantes.
+</p>
+
+<pre><code>int opcao;
+cin &gt;&gt; opcao;
+
+switch (opcao) {
+    case 1:
+        cout &lt;&lt; "Cadastrar";
+        break;
+
+    case 2:
+        cout &lt;&lt; "Consultar";
+        break;
+
+    case 3:
+        cout &lt;&lt; "Sair";
+        break;
+
+    default:
+        cout &lt;&lt; "Opcao invalida";
+}</code></pre>
+
+<p>
+    O comando <code>break</code> encerra a execução do caso atual, enquanto <code>default</code> define o comportamento quando nenhuma das opções anteriores corresponde ao valor informado.
+</p>
+
+<h3>Aplicações</h3>
+
+<p>
+    As estruturas condicionais são muito utilizadas em problemas de programação competitiva que envolvem classificações, validações, comparações, identificação de números pares e ímpares e tomada de decisões.
+</p>

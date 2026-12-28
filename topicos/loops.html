@@ -1,0 +1,92 @@
+
+<h2>Estruturas de Controle</h2>
+
+<p>
+    As estruturas de controle determinam a ordem em que as instruções de um programa são executadas. Entre elas, destacam-se as estruturas de repetição, que permitem executar um mesmo bloco de código várias vezes sem precisar escrever as mesmas instruções repetidamente.
+</p>
+
+<h3>Laço for</h3>
+
+<p>
+    O <code>for</code> é utilizado principalmente quando sabemos quantas vezes determinada operação precisa ser executada. Ele possui três partes: inicialização, condição e atualização.
+</p>
+
+<pre><code>for (int i = 0; i &lt; 5; i++) {
+    cout &lt;&lt; i &lt;&lt; endl;
+}</code></pre>
+
+<p>
+    Nesse exemplo, o programa imprime os números de 0 até 4. A variável <code>i</code> começa em zero e é incrementada a cada repetição.
+</p>
+
+<h3>Laço while</h3>
+
+<p>
+    O <code>while</code> executa um bloco de código enquanto determinada condição for verdadeira. Diferentemente do <code>for</code>, a inicialização e a atualização da variável são realizadas separadamente.
+</p>
+
+<pre><code>int numero = 1;
+
+while (numero &lt;= 5) {
+    cout &lt;&lt; numero &lt;&lt; endl;
+    numero++;
+}</code></pre>
+
+<p>
+    É importante garantir que a condição possa se tornar falsa. Caso contrário, o programa poderá entrar em um laço infinito.
+</p>
+
+<h3>Laço do while</h3>
+
+<p>
+    O <code>do while</code> possui funcionamento semelhante ao <code>while</code>, mas apresenta uma diferença importante: a condição é verificada somente depois da execução do bloco.
+</p>
+
+<pre><code>int numero = 1;
+
+do {
+    cout &lt;&lt; numero &lt;&lt; endl;
+    numero++;
+} while (numero &lt;= 5);</code></pre>
+
+<p>
+    Dessa forma, o bloco de código será executado pelo menos uma vez, mesmo que a condição seja inicialmente falsa.
+</p>
+
+<h3>Comando break</h3>
+
+<p>
+    O comando <code>break</code> interrompe completamente a execução de um laço de repetição.
+</p>
+
+<pre><code>for (int i = 0; i &lt; 10; i++) {
+    if (i == 5) {
+        break;
+    }
+
+    cout &lt;&lt; i &lt;&lt; endl;
+}</code></pre>
+
+<h3>Comando continue</h3>
+
+<p>
+    O comando <code>continue</code> interrompe apenas a repetição atual, fazendo com que o programa avance para a próxima iteração.
+</p>
+
+<pre><code>for (int i = 0; i &lt; 5; i++) {
+    if (i == 2) {
+        continue;
+    }
+
+    cout &lt;&lt; i &lt;&lt; endl;
+}</code></pre>
+
+<h3>Aplicações</h3>
+
+<p>
+    As estruturas de repetição são fundamentais na programação competitiva. Elas permitem percorrer vetores e matrizes, realizar cálculos, processar grandes quantidades de dados e implementar algoritmos.
+</p>
+
+<p>
+    Saber escolher entre <code>for</code>, <code>while</code> e <code>do while</code> ajuda a desenvolver códigos mais organizados, eficientes e fáceis de compreender.
+</p>

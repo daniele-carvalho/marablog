@@ -20,8 +20,14 @@ HTML5, CSS3 e JavaScript.
 
 ## Próximos passos
 
-- Escrever os conteúdos pendentes.
-- Implementar o back-end do login (o formulário envia para `/login`, que ainda não existe).
+- Implementar o back-end do login.
 - Implementar o banco de dados.
 - Fazer a responsividade das páginas.
 - Melhorar o design das páginas de admin e de conteúdo.
+- Escrever os conteúdos pendentes.
+
+
+## Como a IA foi utilizada
+
+- O simulador de algoritmos foi desenvolvido com o auxílio de IA, pois implementar os algoritmos e suas visualizações seria muito trabalhoso. No entanto, o design inicial não ficou tão bom, então fiz várias alterações no CSS para melhorar a aparência do simulador.
+- Alguns ajustes de layout que não estavam dando certo foram resolvidos também com auxílio de IA.

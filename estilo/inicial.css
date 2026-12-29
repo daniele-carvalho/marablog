@@ -495,10 +495,6 @@ footer {
 }
 
 
-/* =========================================================================
-   hover so em dispositivos com mouse
-   (no toque o hover "gruda" e deixava a aba amarela)
-   ========================================================================= */
 
 @media (hover: hover) {
   .icones a:hover .icon { opacity: .6; }
@@ -518,16 +514,7 @@ footer {
 }
 
 
-/* =========================================================================
-   RESPONSIVIDADE
-   - 820px: uma coluna (tablet e celular)
-   - 601 a 820px: ajustes so do tablet
-   - 600px: ajustes do celular
-   - 480px: header compacto
-   - 380px: celulares bem pequenos
-   ========================================================================= */
-
-/* ---------- tablet e celular: uma coluna ---------- */
+/*responsividade*/
 @media (max-width: 820px) {
   /* header e main usam o mesmo respiro lateral, para o logo alinhar com o texto */
   header { padding-inline: clamp(16px, 5vw, 40px); }
@@ -562,7 +549,7 @@ footer {
   }
 }
 
-/* ---------- so tablet (601 a 820px) ---------- */
+/*  so tablet (601 a 820px)*/
 @media (min-width: 601px) and (max-width: 820px) {
   .sobre h1 { font-size: 3rem; }
   .sobre h2 { font-size: 24px; }
@@ -682,7 +669,7 @@ footer {
   #maratona-sim .sim-msg { font-size: .85rem; }
 }
 
-/* ---------- celulares pequenos (ate 480px): header compacto ---------- */
+/* celulares pequenos (ate 480px): header compacto*/
 @media (max-width: 480px) {
   header {
     grid-template-columns: auto 1fr auto;
@@ -722,7 +709,7 @@ footer {
   #maratona-sim { padding: 12px; }
 }
 
-/* ---------- celular deitado (pouca altura) ---------- */
+/* elular deitado (pouca altura)*/
 @media (max-height: 480px) and (orientation: landscape) {
   /* header e botao fixos comem a tela: deixam de grudar */
   header { position: static; }
